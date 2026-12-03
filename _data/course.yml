@@ -1,5 +1,6 @@
 title: Insulinoterapia práctica
 description: Tipos de insulina en el tratamiento de la diabetes. Clasifica perfiles, elige esquemas y educa al paciente con seguridad. Curso autogestionado estilo Google Career Certificates.
-modules: ["modulo-01"]
+modules: ["modulo-01", "modulo-02"]
 nombres:
   modulo-01: "La insulina y su perfil"
+  modulo-02: "Acción rápida y corta (el bolo)"
